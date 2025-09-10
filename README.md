@@ -16,15 +16,19 @@ The project demonstrates the use of object-oriented programming concepts such as
 
 #Screen Recordings
 
-
-
+//1 
+![ScreenRecording1447-03-18at10 22 37pm-ezgif com-optimize](https://github.com/user-attachments/assets/65a5b62d-bda4-46e0-9dd9-7d9a4d13a102)
+//2
+![ScreenRecording1447-03-18at10 22 37pm-ezgif com-optimize-2](https://github.com/user-attachments/assets/d6c7530b-51f6-456c-86c7-ed6f992bb176)
+//3 trying Invalid input
+![ScreenRecording1447-03-18at10 25 46pm-ezgif com-optimize](https://github.com/user-attachments/assets/b2cca921-509c-4bd2-88a4-cf0401d11a1b)
 
 
 ## Features
 - Enter book details: title, author, and year.
 - Validation ensures the year must be a number.
 - Enter magazine details: title, issue number, and year.
-- Validation ensures both issue number and year must be numbers.
+- Validation ensures year must be numbers.
 - Books are stored in a list.
 - Magazines are stored in a separate list.
 - Uses Future and async/await to handle input in a non-blocking way.
