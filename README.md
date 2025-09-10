@@ -6,6 +6,18 @@ The project demonstrates the use of object-oriented programming concepts such as
 
 
 ## Output
+#ScreenShots
+<img width="1512" height="982" alt="Screenshot 1447-03-18 at 10 33 07 pm" src="https://github.com/user-attachments/assets/84f56348-a8a0-439d-9afc-3bc34b7d4b09" />
+<img width="1512" height="982" alt="Screenshot 1447-03-18 at 10 32 34 pm" src="https://github.com/user-attachments/assets/987623f2-2e28-4a5f-a126-eea4056911af" />
+
+<img width="1512" height="982" alt="Screenshot 1447-03-18 at 10 33 07 pm" src="https://github.com/user-attachments/assets/f67200f6-5a38-4b1a-8e2a-ea20832d7a95" />
+
+<img width="823" height="282" alt="Screenshot 1447-03-18 at 10 34 36 pm" src="https://github.com/user-attachments/assets/8314a010-fbf8-4d11-bc71-aff16e3ef6d0" />
+
+#Screen Recordings
+
+
+
 
 
 ## Features
@@ -15,7 +27,7 @@ The project demonstrates the use of object-oriented programming concepts such as
 - Validation ensures both issue number and year must be numbers.
 - Books are stored in a list.
 - Magazines are stored in a separate list.
-- Uses Future and async/await to handle input.
+- Uses Future and async/await to handle input in a non-blocking way.
 - Re-prompts the user if they enter invalid data.
 - Books are displayed in the format: Title by Author (Year).
 - Magazines are displayed in the format: Title – Issue (Year).
